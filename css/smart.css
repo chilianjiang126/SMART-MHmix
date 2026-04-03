@@ -1,0 +1,529 @@
+.border1{
+    -fx-border-width: 0;
+}
+
+.background1{
+    -fx-background-color: #FFFFFF;
+}
+
+.background2{
+    -fx-background-color: #3875d6;
+}
+
+.background3{
+    -fx-background-color: #a6a6a6;
+}
+
+.background4{
+    -fx-background-color: #d8e0f1;
+}
+
+.text1{
+    -fx-font-size: 10px;
+    -fx-font-family: Arial;
+}
+
+.text2{
+    -fx-font-size: 12px;
+    -fx-font-family: Arial;
+}
+
+.text3{
+    -fx-font-size: 14px;
+    -fx-font-family: Arial;
+}
+
+.text4{
+    -fx-font-size: 16px;
+    -fx-font-family: Arial;
+}
+
+.text5{
+    -fx-font-size: 18px;
+    -fx-font-family: Arial;
+}
+
+.text6{
+    -fx-font-size: 20px;
+    -fx-font-family: Arial;
+}
+
+.text_color1{
+    -fx-text-fill: BLACK;
+}
+
+.text_color2{
+    -fx-text-fill: GRAY;
+}
+
+.text_color3{
+    -fx-text-fill: #FFFFFF;
+}
+
+.text_color4{
+    -fx-text-fill: #6e6e6e;
+}
+
+.text_color5{
+    -fx-text-fill: #3875d6;
+}
+
+.button1{
+    -fx-background-color: #a6a6a6; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: #a6a6a6; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 0px 0px; /* 内边距 */
+}
+
+.button1:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button2{
+    -fx-background-color: GRAY; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: GRAY; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 0px 0px; /* 内边距 */
+}
+
+.button2:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button11{
+    -fx-background-color: #a6a6a6; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: #a6a6a6; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 0px 0px; /* 内边距 */
+}
+
+.button11:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button21{
+    -fx-background-color: GRAY; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: GRAY; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 0px 0px; /* 内边距 */
+}
+
+.button21:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button12{
+    -fx-background-color: #a6a6a6; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: #a6a6a6; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 12px; /* 字体大小 */
+    -fx-padding: 0px 0px; /* 内边距 */
+}
+
+.button12:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button22{
+    -fx-background-color: GRAY; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: GRAY; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 12px; /* 字体大小 */
+    -fx-padding: 0px 0px; /* 内边距 */
+}
+
+.button22:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button3{
+    -fx-background-color: #f4f4f4; /* 按钮背景颜色 */
+    -fx-background-radius: 10 10 0 0, 10 10 0 0, 0 0 0 0, 0 0 0 0;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: GRAY; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 17px; /* 字体大小 */
+    -fx-padding: 10px 3px; /* 内边距 */
+}
+
+.button4{
+    -fx-background-color: transparent; /* 按钮背景颜色 */
+    -fx-background-radius: 10 10 0 0, 10 10 0 0, 0 0 0 0, 0 0 0 0;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: WHITE; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 17px; /* 字体大小 */
+    -fx-padding: 9px 3px; /* 内边距 */
+}
+
+.button5{
+    -fx-background-color: #a3ccdf; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: #a3ccaf; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 0px 0px; /* 内边距 */
+}
+
+.button5:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button6{
+    -fx-background-color: #a3ccdf; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: a3ccdf; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: RED; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.button6:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.button7{
+    -fx-background-color: #808080; /* 按钮背景颜色 */
+    -fx-background-radius: 5px;
+    -fx-border-color: #808080; /* 边框颜色 */
+    -fx-border-radius: 5px;
+
+    -fx-text-alignment: center;
+    -fx-text-fill: white; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 2px 2px; /* 内边距 */
+}
+
+.button7:hover {
+    -fx-background-color: #3875d6; /* 按钮鼠标悬停背景颜色 */
+    -fx-border-color: #3875d6; /* 边框颜色 */
+}
+
+.label1 {
+    -fx-alignment: center;
+    -fx-text-fill: BLACK; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 14px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.label2 {
+    -fx-alignment: center;
+    -fx-text-fill: BLACK; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 16px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.label2_1 {
+    -fx-alignment: center;
+    -fx-text-fill: BLUE; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 16px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.label3 {
+    -fx-alignment: center;
+    -fx-text-fill: BLACK; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 18px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.label3_1 {
+    -fx-alignment: center;
+    -fx-text-fill: BLUE; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 18px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.label4 {
+    -fx-alignment: center;
+    -fx-text-fill: BLACK; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 20px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.label5 {   //for *
+    -fx-alignment: center;
+    -fx-text-fill: #3875d6; /* 文本颜色 */
+    -fx-font-family: Arial;
+    -fx-font-size: 20px; /* 字体大小 */
+    -fx-padding: 3px 3px; /* 内边距 */
+}
+
+.label_left1 {   //for *
+    -fx-alignment: left;
+}
+
+.table1{
+    -fx-background-color: #f2f2f2;
+    -fx-border-color: #ccc;
+    -fx-border-width: 3px;
+    //-fx-border-color: #a6a6a6; /* 边框颜色 */
+    -fx-border-radius: 5px;
+}
+
+.table1 .table-cell {
+    -fx-font-size: 14px;
+}
+
+.table2{
+    -fx-background-color: #f2f2f2;
+    -fx-background-radius: 3px;
+}
+
+.table2 .table-cell {
+    -fx-font-size: 13px;
+}
+
+.font_size1{
+    -fx-font-size: 14px; /* 字体大小 */
+}
+
+.font_size2{
+    -fx-font-size: 16px; /* 字体大小 */
+}
+
+.font_size3{
+    -fx-font-size: 18px; /* 字体大小 */
+}
+
+.font_size4{
+    -fx-font-size: 20px; /* 字体大小 */
+}
+
+.font_size5{
+    -fx-font-size: 22px; /* 字体大小 */
+}
+
+.font_color1{
+    -fx-text-fill: #000000; /* 字体颜色 */
+}
+
+.font_color2{
+    -fx-text-fill: #FFFFFF; /* 字体颜色 */
+}
+
+.font_color3{
+    -fx-text-fill: #3875d6; /* 字体颜色 */
+}
+
+.choice-box1 {
+    -fx-background-color: #F0F0F0;
+    -fx-background-radius: 10;
+    -fx-border-color: #CCCCCC;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-padding: 0;
+    -fx-prompt-text-fill: #999999;
+    -fx-focus-color: transparent;
+}
+
+.choice-box1 .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #000000; /* 设置字体颜色为红色 */
+}
+
+.choice-box1 .list-cell {
+    -fx-background-color: #F0F0F0;
+}
+
+.choice-box1 .list-view {
+    -fx-background-color: #F0F0F0;
+}
+
+.choice-box2 {
+    -fx-background-color: #e5e5e5;
+    -fx-background-radius: 3;
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 0;
+    -fx-border-radius: 3;
+    -fx-padding: 0;
+}
+
+.choice-box2 .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #000000; /* 设置字体颜色为红色 */
+}
+
+.cb_white .box {
+    -fx-background-color: white;
+    //-fx-padding: 0.166667em; /* 让方框与勾选标记之间有一定的距离 */
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.choice-box3 {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+}
+
+.choice-box3 .label {
+    -fx-font-family: Arial;
+    -fx-font-size: 14px;
+    -fx-text-fill: black;
+    -fx-padding: 2 2 2 7px;
+}
+
+.choice-box4 {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 3;
+    -fx-border-radius: 3;
+}
+
+.choice-box4 .label {
+    -fx-font-family: Arial;
+    -fx-font-size: 12px;
+    -fx-text-fill: black;
+    -fx-padding: 3 3 3 3px;
+}
+
+.cb_gray .box {
+    -fx-background-color: gray;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_black .box {
+    -fx-background-color: black;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_red .box {
+    -fx-background-color: red;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_pink .box {
+    -fx-background-color: pink;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_orange .box {
+    -fx-background-color: orange;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_yellow .box {
+    -fx-background-color: yellow;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_green .box {
+    -fx-background-color: green;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_magenta .box {
+    -fx-background-color: magenta;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_cyan .box {
+    -fx-background-color: cyan;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_blue .box {
+    -fx-background-color: blue;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.cb_purple .box {
+    -fx-background-color: purple;
+    -fx-font-size: 13px; /* 设置字体大小 */
+}
+
+.text_area1{
+    -fx-background-color: #f2f2f2;
+    -fx-border-color: #ccc;
+    -fx-border-width: 3px;
+    -fx-border-radius: 5px;
+    //--
+    -fx-font-family: Arial;
+    -fx-font-size: 16px; /* 字体大小 */
+    -fx-text-fill: #84cbe4; /* 文本颜色 */
+}
+
+.radio-button1 .radio {
+    -fx-shape: "M7,0C3.1,0,0,3.1,0,7s3.1,7,7,7s7-3.1,7-7S10.9,0,7,0";
+    -fx-scale-x: 1.0; /* 调整圆点宽度 */
+    -fx-scale-y: 1.0; /* 调整圆点高度 */
+    -fx-background-color: #007bff; /* 设置背景颜色 */
+}
+
+.radio-button1 .radio:selected .dot {
+    -fx-background-color: #dc3545; /* 设置选中时的颜色 */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

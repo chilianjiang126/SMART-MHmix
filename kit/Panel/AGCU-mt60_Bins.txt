@@ -1,0 +1,181 @@
+Version	GMID-X v 1.2
+Chemistry Kit	mt60 SNP_v1.2
+BinSet Name	mt60 SNP_bins_IDX_v1.2
+Panel Name	AGCU-mt60
+Marker Name	10398
+G	106.5	0.75	0.75
+A	110.62	0.75	0.75	virtual
+Marker Name	9bp
+DEL	117.23	0.75	0.75
+NORM	126.37	0.75	0.75	virtual
+Marker Name	10873
+T	132.19	0.75	0.75
+C	135.44	0.75	0.75	virtual
+Marker Name	3010
+G	141.44	0.75	0.75
+A	145.12	0.75	0.75	virtual
+Marker Name	709
+G	152.83	0.75	0.75
+A	155.88	0.75	0.75	virtual
+Marker Name	7196
+C	159.57	0.75	0.75
+A	163.28	0.75	0.75	virtual
+Marker Name	12705
+C	169.14	0.75	0.75
+T	171.85	0.75	0.75	virtual
+Marker Name	3970
+C	179.54	0.75	0.75
+T	182.88	0.75	0.75	virtual
+Marker Name	13104
+G	189.52	0.75	0.75
+A	192.69	0.75	0.75	virtual
+Marker Name	10310
+G	195.56	0.75	0.75
+A	198.62	0.75	0.5	virtual
+Marker Name	5178
+C	202.13	0.5	0.75
+A	205.91	0.75	0.75	virtual
+Marker Name	13928
+G	214.17	0.75	0.75
+C	217.46	0.75	0.75	virtual
+Marker Name	6446
+G	223.88	0.75	0.75
+A	227.53	0.75	0.75	virtual
+Marker Name	8414
+C	237.08	0.75	0.75
+T	239.83	0.75	0.75	virtual
+Marker Name	8793.8794
+8793C	246.64	0.6	0.6
+C	248.06	0.6	0.6	virtual
+T	249.7	0.6	0.6
+Marker Name	15043
+A	262.58	0.75	0.75
+G	265.96	0.75	0.75	virtual
+Marker Name	16311
+C	275.28	0.75	0.75
+T	278.71	0.75	0.75	virtual
+Marker Name	16126.16129
+CG	291.42	0.75	0.75
+TA	293.56	0.75	0.75	virtual
+TG	295.81	0.75	0.75
+Marker Name	8701.8697
+G	98.98	0.75	0.75	virtual
+A	101.67	0.75	0.75
+8697A	103.96	0.75	0.5	virtual
+Marker Name	4883
+C	106.54	0.5	0.75
+T	109.5	0.75	0.75	virtual
+Marker Name	10400
+C	114.48	0.75	0.75
+T	118.8	0.75	0.75	virtual
+Marker Name	CA
+3	123.08	0.75	0.75
+4	125.15	0.75	0.75	virtual
+5	127.32	0.75	0.75
+6	129.41	0.75	0.75	virtual
+7	131.33	0.75	0.75
+8	133.45	0.75	0.75	virtual
+Marker Name	1719
+G	137.33	0.75	0.75
+A	141.53	0.75	0.75	virtual
+Marker Name	14668
+C	147.4	0.75	0.75
+T	151.74	0.75	0.75	virtual
+Marker Name	12811
+C	156.1	0.75	0.75
+T	159.67	0.75	0.75	virtual
+Marker Name	9824
+T	163.59	0.75	0.75
+C	166.76	0.6	0.75	virtual
+A	168.8	0.6	0.75
+Marker Name	9123
+A	183.63	0.75	0.75
+G	188.02	0.75	0.75	virtual
+Marker Name	7028
+C	193.78	0.75	0.75
+T	196.85	0.75	0.75	virtual
+Marker Name	11719
+G	203.34	0.75	0.75
+A	207.41	0.75	0.75	virtual
+Marker Name	8584
+G	212.22	0.75	0.75
+A	216.23	0.75	0.75	virtual
+Marker Name	11251
+A	226.9	0.75	0.75
+G	229.3	0.75	0.75	virtual
+Marker Name	8020
+G	236.35	0.75	0.75
+A	240.36	0.75	0.75	virtual
+Marker Name	5460
+G	248.67	0.75	0.75
+A	252.42	0.75	0.75	virtual
+Marker Name	2706
+G	258.24	0.75	0.75
+A	262.15	0.75	0.5	virtual
+Marker Name	11215
+C	264.54	0.5	0.75
+T	266.28	0.75	0.75	virtual
+Marker Name	4216
+T	269.67	0.75	0.75
+C	271.98	0.75	0.75	virtual
+Marker Name	12372
+A	277.16	0.75	0.75
+G	281.98	0.75	0.75	virtual
+Marker Name	16362
+T	287.83	0.75	0.75
+C	290.86	0.75	0.75	virtual
+Marker Name	9698
+C	295.14	0.75	0.75
+T	297.85	0.75	0.75	virtual
+Marker Name	1541
+C	318.21	0.75	0.75
+T	321.16	0.75	0.75	virtual
+Marker Name	8684
+T	97.97	0.75	0.75
+C	100.96	0.75	0.75	virtual
+Marker Name	9477
+G	105.47	0.75	0.75
+A	108.15	0.75	0.75	virtual
+Marker Name	4491
+A	126.28	0.75	0.75
+G	130.18	0.75	0.75	virtual
+Marker Name	1811
+G	141.34	0.75	0.75
+A	144.93	0.75	0.5	virtual
+Marker Name	16316.16319
+GG	147.28	0.5	0.6
+AG	149.36	0.6	0.6	virtual
+AA	151.34	0.75	0.75
+Marker Name	9545
+G	169.31	0.75	0.75
+A	172.56	0.75	0.75	virtual
+Marker Name	152
+C	193.09	0.75	0.75
+T	195.96	0.75	0.75	virtual
+Marker Name	14569
+G	204.76	0.75	1.1	virtual
+A	208.13	1.2	0.75
+Marker Name	8964
+C	225.34	0.75	0.75
+T	228.47	0.75	0.75	virtual
+Marker Name	10397
+G	237.82	0.75	0.75
+A	241.53	0.75	0.75	virtual
+Marker Name	3348
+G	248.03	0.75	0.75
+A	250.81	0.75	0.75	virtual
+Marker Name	4833
+G	259.17	0.75	0.75
+A	262.36	0.75	0.5	virtual
+Marker Name	7600
+G	265.08	0.5	0.75
+A	268.36	0.75	0.75	virtual
+Marker Name	5417
+G	271.87	0.75	0.75
+A	275.28	0.75	0.75
+Marker Name	5442
+C	295.47	0.75	0.75
+T	297.51	0.75	0.75	virtual
+Marker Name	15784
+C	310.84	0.75	0.75
+T	314.06	0.75	0.75	virtual

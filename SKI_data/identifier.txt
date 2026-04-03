@@ -1,0 +1,3 @@
+CG1	id_CG001
+CG2	id_CG002
+CG3	id_CG003

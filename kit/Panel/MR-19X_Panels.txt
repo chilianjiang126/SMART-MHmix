@@ -1,0 +1,24 @@
+Version	GMID-X v 1.6
+Kit type:	MICROSATELLITE
+Chemistry Kit	MR19X Kits_1.3	none
+Panel	MR-19X	none
+DXS6795	blue	95.0	167.0	9,11	3	none	false	false	9, 10, 11, 12, 13, 14, 15, 16, 17, 
+DXS6803	blue	172.0	225.0	12.3,14	4	none	false	false	10, 11, 12, 12.3, 13.3, 14.3, 
+DXS6807	blue	230.0	280.0	11,14	4	none	false	false	10, 11, 12, 13, 14, 15, 16, 
+DXS9907	blue	285.0	343.0	12	4	none	false	false	8, 9, 10, 11, 11.2, 12, 12.2, 13, 14, 15, 16, 
+DXS7423	blue	345.0	410.0	13,15	4	none	false	false	11, 12, 13, 14, 15, 16, 17, 
+AMEL	green	95.0	110.0	X	6	none	false	false	X, Y, 
+GATA172D05	green	115.0	176.0	10,11	4	none	false	false	6, 7, 8, 9, 10, 11, 12, 
+DXS101	green	178.0	235.0	25,27	3	none	false	false	20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 
+DXS9902	green	240.0	300.0	12	4	none	false	false	7, 8, 9, 10, 11, 12, 13, 14, 
+DXS7133	green	305.0	355.0	9,12	4	none	false	false	6, 8, 9, 10, 11, 12, 
+DXS6810	green	360.0	410.0	18	4	none	false	false	14, 16, 18, 19, 20, 
+GATA31E08	yellow	95.0	155.0	9,12	4	none	false	false	6, 7, 8, 9, 10, 11, 12, 13, 
+DXS6800	yellow	160.0	203.0	19	4	none	false	false	15, 16, 17, 18, 19, 20, 21, 22, 
+DXS981	yellow	205.0	255.0	13,15	4	none	false	false	9, 10, 12, 13, 14, 16, 17, 18, 
+DXS10162	yellow	258.0	340.0	16,18	4	none	false	false	15, 16, 17, 18, 19, 20, 21, 22, 
+DXS6809	yellow	346.0	410.0	31,35	4	none	false	false	29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 
+GATA165B12	red	85.0	130.0	11	4	none	false	false	8, 9, 10, 11, 12, 13, 
+DXS10079	red	132.0	193.0	19,21	4	none	false	false	14, 15, 15.2, 16, 17, 18, 18.2, 19, 20, 20.2, 21, 21.2, 22, 23, 24, 
+DXS10135	red	198.0	314.0	22,29	4	none	false	false	14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 
+HPRTB	red	315.0	410.0	12,14	4	none	false	false	10, 11, 12, 13, 14, 15, 16, 
